@@ -1,4 +1,4 @@
-* Add support for SMS notifications in case a miner goes offline, with a configurable delay before notification is sent.
+* Add support for telegram notifications in case a miner goes offline, with a configurable delay before notification is sent.
 * Update how config is setup to make it clear that Wallets functionality is separate from Miner monitoring
 * Rewrite/reformate readme to make it easier to use
 * Add configurable option to allow the web served page to auto-update
