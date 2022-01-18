@@ -12,3 +12,4 @@
 * Add an option in the web UI to remove inactive miners from the list manually (currently they persist forever)
 * Use TLS
 * Add /configure endpoint for ease of initial setup (maybe)
+* Embed /templates into the application instead of having a separate directory for html templates.
