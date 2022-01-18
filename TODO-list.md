@@ -1,4 +1,6 @@
 * Add support for SMS notifications in case a miner goes offline, with a configurable delay before notification is sent.
+* Update how config is setup to make it clear that Wallets functionality is separate from Miner monitoring
+* Rewrite/reformate readme to make it easier to use
 * Add configurable option to allow the web served page to auto-update
 * Add support for pool Miner statistics.
 * Add support for wallet balance for imported watch-only addresses
