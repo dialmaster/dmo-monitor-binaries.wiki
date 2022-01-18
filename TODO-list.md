@@ -3,5 +3,5 @@
 3. Add support for wallet balance for imported watch-only addresses
 4. Add configurable option to allow the web served page to auto-update
 5. Add an option in the web UI to remove inactive miners from the list manually (currently they persist forever)
-5. Change from http to https
+5. Use TLS
 6. Add basic auth or token authentication.
