@@ -1,5 +1,6 @@
 * Add estimated coin total for today
 * Add support for telegram notifications in case a miner goes offline, with a configurable delay before notification is sent.
+* Add basic auth support for the web page and the miner requests to the monitor
 * General code cleanup and fixing to follow golang best practices (not visible to the user)
 * Update how config is setup to make it clear that Wallets functionality is separate from Miner monitoring
 * Rewrite/reformate readme to make it easier to use
@@ -10,4 +11,3 @@
 * Add support for wallet balance for imported watch-only addresses
 * Add an option in the web UI to remove inactive miners from the list manually (currently they persist forever)
 * Use TLS
-* Add basic auth or token authentication for requests (would require additional change to DynMiner)
