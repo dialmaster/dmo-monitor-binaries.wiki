@@ -5,7 +5,7 @@
 * General code cleanup and fixing to follow golang best practices (not visible to the user)
 * Update how config is setup to make it clear that Wallets functionality is separate from Miner monitoring
 * Rewrite/reformate readme to make it easier to use
-* Add configurable option to allow the web served page to auto-update (or UI interface option to enable/disable)
+* Add UI option to web interface to allow enable/disable autorefresh with countdown to next refresh
 * Make UI nicer with collapsible sections or tabs
 * Add graphs to UI
 * Add support for pool Miner statistics.
