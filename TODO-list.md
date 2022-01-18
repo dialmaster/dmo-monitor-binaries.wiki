@@ -1,7 +1,9 @@
 * Add support for telegram notifications in case a miner goes offline, with a configurable delay before notification is sent.
 * Update how config is setup to make it clear that Wallets functionality is separate from Miner monitoring
 * Rewrite/reformate readme to make it easier to use
-* Add configurable option to allow the web served page to auto-update
+* Add configurable option to allow the web served page to auto-update (or UI interface option to enable/disable)
+* Make UI nicer with collapsible sections or tabs
+* Add graphs to UI
 * Add support for pool Miner statistics.
 * Add support for wallet balance for imported watch-only addresses
 * Add an option in the web UI to remove inactive miners from the list manually (currently they persist forever)
