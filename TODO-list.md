@@ -1,4 +1,5 @@
 * Add estimated coin total for today
+* Improve KH/MH/GH display with standard format (X.XX for format) assuming anyone in the world ever gets up to GH :)
 * Add support for telegram notifications in case a miner goes offline, with a configurable delay before notification is sent.
 * Add basic auth support for the web page and the miner requests to the monitor
 * General code cleanup and fixing to follow golang best practices (not visible to the user)
