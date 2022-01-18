@@ -11,3 +11,4 @@
 * Add support for wallet balance for imported watch-only addresses
 * Add an option in the web UI to remove inactive miners from the list manually (currently they persist forever)
 * Use TLS
+* Add /configure endpoint for ease of initial setup (maybe)
