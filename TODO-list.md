@@ -10,6 +10,6 @@
 * Add support for pool Miner statistics.
 * Add support for wallet balance for imported watch-only addresses
 * Add an option in the web UI to remove inactive miners from the list manually (currently they persist forever)
+* Embed /templates into the application instead of having a separate directory for html templates.
 * Use TLS
 * Add /configure endpoint for ease of initial setup (maybe)
-* Embed /templates into the application instead of having a separate directory for html templates.
