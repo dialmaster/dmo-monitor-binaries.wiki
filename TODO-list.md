@@ -21,4 +21,5 @@
 * Add support for pool Miner statistics.
 * Add support for wallet balance for imported watch-only addresses
 * Use TLS
+* ARIA complaince
 * Add /configure endpoint for ease of initial setup (maybe)
