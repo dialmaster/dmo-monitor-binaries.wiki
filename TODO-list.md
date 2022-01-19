@@ -2,6 +2,7 @@
 * Add support for telegram notifications in case a miner goes offline, with a configurable delay before notification is sent -- DONE
 * Update how config is setup to make it clear that Wallets functionality is separate from Miner monitoring -- DONE
 * Add an option in the web UI to remove inactive miners from the list manually (currently they persist forever) -- DONE
+* Make error handling in program better (not really a user visible change)
 * Make the telegram bot a little friendlier with a greeting that gives you usage instructions
 * Make the delay between a miner going offline and the telegram notification being sent configurable separately from it being displayed as offline in the UI.
 * Make the miner removal popup into a proper modal instead of an ugly .js "confirm"
