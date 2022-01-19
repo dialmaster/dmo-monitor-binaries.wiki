@@ -1,11 +1,12 @@
 ## COMPLETED
-* Add estimated coin total for today -- DONE
-* Add support for telegram notifications in case a miner goes offline, with a configurable delay before notification is sent -- DONE
-* Update how config is setup to make it clear that Wallets functionality is separate from Miner monitoring -- DONE
-* Add an option in the web UI to remove inactive miners from the list manually (currently they persist forever) -- DONE
-* Make the telegram bot a little friendlier with a greeting that gives you usage instructions -- DONE
-* Make autorefresh for web UI time configurable via config (or allow it to just be turned off) -- DONE
-* Rewrite/reformate readme to make it easier to use -- DONE
+* Embed /templates into the application instead of having a separate directory for html templates.
+* Add estimated coin total for today
+* Add support for telegram notifications in case a miner goes offline, with a configurable delay before notification is sent
+* Update how config is setup to make it clear that Wallets functionality is separate from Miner monitoring
+* Add an option in the web UI to remove inactive miners from the list manually (currently they persist forever) 
+* Make the telegram bot a little friendlier with a greeting that gives you usage instructions 
+* Make autorefresh for web UI time configurable via config (or allow it to just be turned off)
+* Rewrite/reformate readme to make it easier to use
 
 ## PENDING
 * Make error handling in program better (not really a user visible change)
@@ -19,6 +20,5 @@
 * Add graphs to UI
 * Add support for pool Miner statistics.
 * Add support for wallet balance for imported watch-only addresses
-* Embed /templates into the application instead of having a separate directory for html templates.
 * Use TLS
 * Add /configure endpoint for ease of initial setup (maybe)
