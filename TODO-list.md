@@ -1,3 +1,5 @@
+### Version 1.0
+
 ## COMPLETED
 * Embed /templates into the application instead of having a separate directory for html templates.
 * Add estimated coin total for today
@@ -25,5 +27,5 @@
 * Use TLS
 * ARIA complaince
 
-## Version 2.0
+### Version 2.0 (once version 1.0 features are complete)
 * Add remote management including ability to remote restart miners, remotely manage miner config, and ability to remotely deploy new versions of DynMiner executable and the associated .cl file.
