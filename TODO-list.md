@@ -11,10 +11,10 @@
 * Improve KH/MH/GH display formatting
 
 ## PENDING
-* Make error handling in program better (not really a user visible change)
 * Make the delay between a miner going offline and the telegram notification being sent configurable separately from it being displayed as offline in the UI.
 * Make the miner removal popup into a proper modal instead of an ugly .js "confirm"
 * Add basic auth support for the web page and the miner requests to the monitor
+* Make error handling in program better (not really a user visible change)
 * General code cleanup and fixing to follow golang best practices (not visible to the user)
 * Cleanup and make console output nicer
 * Make UI nicer with collapsible sections or tabs
