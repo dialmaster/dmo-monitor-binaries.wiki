@@ -16,9 +16,10 @@
 * Make the miner removal popup into a proper modal instead of an ugly .js "confirm"
 * Add basic auth support for the web page and the miner requests to the monitor
 * General code cleanup and fixing to follow golang best practices (not visible to the user)
+* Cleanup and make console output nicer
 * Make UI nicer with collapsible sections or tabs
 * Add graphs to UI
-* Add support for pool Miner statistics.
+* Add support for pool Miner statistics (if possible...)
 * Add support for wallet balance for imported watch-only addresses
 * Use TLS
 * ARIA complaince
