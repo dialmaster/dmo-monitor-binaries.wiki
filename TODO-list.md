@@ -11,6 +11,7 @@
 * Improve KH/MH/GH display formatting
 
 ## PENDING
+* Add version string
 * Make the delay between a miner going offline and the telegram notification being sent configurable separately from it being displayed as offline in the UI.
 * Make the miner removal popup into a proper modal instead of an ugly .js "confirm"
 * Add basic auth support for the web page and the miner requests to the monitor
@@ -24,3 +25,5 @@
 * Use TLS
 * ARIA complaince
 
+## Version 2.0
+* Add remote management including ability to remote restart miners, remotely manage miner config, and ability to remotely deploy new versions of DynMiner executable and the associated .cl file.
