@@ -11,9 +11,9 @@
 * Rewrite/reformate readme to make it easier to use
 * Show how long mining worker has been offline when it is marked as offline in web ui
 * Improve KH/MH/GH display formatting
+* Add version string
 
 ## PENDING
-* Add version string
 * Make the delay between a miner going offline and the telegram notification being sent configurable separately from it being displayed as offline in the UI.
 * Make the miner removal popup into a proper modal instead of an ugly .js "confirm"
 * Add basic auth support for the web page and the miner requests to the monitor
