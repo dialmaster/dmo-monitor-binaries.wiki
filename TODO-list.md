@@ -1,4 +1,4 @@
-### Version 1.0 - Monitoring only (will always be free to use)
+# Version 1.0 - Monitoring only (will always be free to use)
 
 ## COMPLETED
 * Embed /templates into the application instead of having a separate directory for html templates.
@@ -28,5 +28,8 @@
 * Use TLS
 * ARIA complaince
 
-### Version 2.0 - Monitoring and Remote Management (once version 1.0 features are complete, will be a paid version)
-* Add remote management including ability to remote restart miners, remotely manage miner config, and ability to remotely deploy new versions of DynMiner executable and the associated .cl file.
+# Version 2.0 - Monitoring and Remote Management (once version 1.0 features are complete, will be a paid version)
+## Roadmapped features.
+* Remotely restart miners.
+* Remotely manage miner config (eg GPU parameters, solo or pool, address to mine to). 
+* Remotely manage and deploy new versions of DynMiner executable and the associated .cl file to miners.
