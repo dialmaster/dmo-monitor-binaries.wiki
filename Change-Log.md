@@ -1,5 +1,5 @@
 ## Version 1.0 -- initial release.
-# Features
+#  Features
 - Links to miners running compatible code.
 - Displays miner stats: hashrate, submits, reject, and accepts as reported by connected miners both for solo and pool mining.
 - Supplied executables for both Windows and Linux.
