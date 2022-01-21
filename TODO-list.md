@@ -14,6 +14,7 @@
 * Add version string
 
 ## PENDING
+* Add daily/weekly/months dollar earnings section via coingecko price lookup
 * Make the delay between a miner going offline and the telegram notification being sent configurable separately from it being displayed as offline in the UI.
 * Make the miner removal popup into a proper modal instead of an ugly .js "confirm"
 * Add basic auth support for the web page and the miner requests to the monitor
