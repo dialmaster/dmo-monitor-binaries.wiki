@@ -13,18 +13,18 @@
 * Improve KH/MH/GH display formatting
 * Add version string
 * Add daily/weekly/months dollar earnings section via coingecko price lookup
+* General code cleanup and fixing to follow golang best practices (not visible to the user)
 
-## PENDING
+## PENDING (in order of current precedence)
 * Make the delay between a miner going offline and the telegram notification being sent configurable separately from it being displayed as offline in the UI.
 * Make the miner removal popup into a proper modal instead of an ugly .js "confirm"
 * Add basic auth support for the web page and the miner requests to the monitor
 * Make error handling in program better (not really a user visible change)
-* General code cleanup and fixing to follow golang best practices (not visible to the user)
 * Cleanup and make console output nicer
 * Make UI nicer with collapsible sections or tabs
-* Add graphs to UI
 * Add support for pool Miner statistics (if possible...?)
 * Add support for wallet balance for imported watch-only addresses
+* Add graphs to UI
 * Use TLS
 * ARIA complaince
 
