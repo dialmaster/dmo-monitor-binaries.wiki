@@ -16,8 +16,9 @@
 * General code cleanup and fixing to follow golang best practices (not visible to the user)
 
 ## Pending (in order of current precedence)
-### Proposed Features
+### Proposed Work
 * Make the delay between a miner going offline and the telegram notification being sent configurable separately from it being displayed as offline in the UI.
+* Check for race conditions, update code to ensure they can't happen (not that I've _seen_ them yet)
 * Make the miner removal popup into a proper modal instead of an ugly .js "confirm"
 * Add basic auth support for the web page and the miner requests to the monitor
 * Make error handling in program better (not really a user visible change)
