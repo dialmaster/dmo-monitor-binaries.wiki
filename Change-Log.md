@@ -1,4 +1,4 @@
-# Version 1.0 -- initial release.
+# Version 1.0 -- Initial release
 ##  Features
 - Links to miners running compatible code.
 - Displays miner stats: hashrate, submits, reject, and accepts as reported by connected miners both for solo and pool mining.
@@ -9,4 +9,4 @@
 - Display of earnings estimates when linked to wallets via current coingecko price.
 - Ability to remove inactive miners from list via web ui.
 ## Notes
-- Not yet supported by Foundation miner. Only works with provided Windows executable and .cl file based on Foundation version 2.05
+- Not yet supported by Foundation miner. Only works with provided Windows executable and .cl file based on Foundation version 2.05.
