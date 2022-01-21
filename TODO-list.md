@@ -12,6 +12,7 @@
 * Show how long mining worker has been offline when it is marked as offline in web ui
 * Improve KH/MH/GH display formatting
 * Add version string
+* Add earning estimations
 
 ## PENDING
 * Add daily/weekly/months dollar earnings section via coingecko price lookup
