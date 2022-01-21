@@ -12,10 +12,9 @@
 * Show how long mining worker has been offline when it is marked as offline in web ui
 * Improve KH/MH/GH display formatting
 * Add version string
-* Add earning estimations
+* Add daily/weekly/months dollar earnings section via coingecko price lookup
 
 ## PENDING
-* Add daily/weekly/months dollar earnings section via coingecko price lookup
 * Make the delay between a miner going offline and the telegram notification being sent configurable separately from it being displayed as offline in the UI.
 * Make the miner removal popup into a proper modal instead of an ugly .js "confirm"
 * Add basic auth support for the web page and the miner requests to the monitor
@@ -24,7 +23,7 @@
 * Cleanup and make console output nicer
 * Make UI nicer with collapsible sections or tabs
 * Add graphs to UI
-* Add support for pool Miner statistics (if possible...)
+* Add support for pool Miner statistics (if possible...?)
 * Add support for wallet balance for imported watch-only addresses
 * Use TLS
 * ARIA complaince
