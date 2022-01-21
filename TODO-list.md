@@ -16,6 +16,7 @@
 * General code cleanup and fixing to follow golang best practices (not visible to the user)
 
 ## Pending (in order of current precedence)
+### Proposed Features
 * Make the delay between a miner going offline and the telegram notification being sent configurable separately from it being displayed as offline in the UI.
 * Make the miner removal popup into a proper modal instead of an ugly .js "confirm"
 * Add basic auth support for the web page and the miner requests to the monitor
@@ -24,12 +25,12 @@
 * Make UI nicer with collapsible sections or tabs
 * Add support for pool Miner statistics (if possible...?)
 * Add support for wallet balance for imported watch-only addresses
-* Add graphs to UI
-* Use TLS
-* ARIA compliance
+* Add graphs to UI showing coins per hour and day.
+* Use TLS.
 
-# Version 2.0 - Monitoring and Remote Management (once version 1.0 features are complete, will be a paid version)
-## Proposed features.
+# Version 2.0 - Monitoring and Remote Management (Once version 1.0 features are complete -- will be a paid version)
+## Pending
+### Proposed Features
 * Remotely restart miners.
 * Remotely manage miner config (eg GPU parameters, solo or pool, address to mine to). 
 * Remotely manage and deploy new versions of DynMiner executable and the associated .cl file to miners.
